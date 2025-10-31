@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "name": "My Updated Moodboard",
+    "mode": "moodboard",
+    "items": [
+      {
+        "id": "item1",
+        "content": "Beautiful Colors",
+        "details": [
+          "Vibrant",
+          "Inspiring"
+        ],
+        "aiGenerated": true,
+        "position": {
+          "x": 100.0,
+          "y": 200.0
+        },
+        "type": "text",
+        "title": "Color Palette"
+      }
+    ],
+    "createdAt": "2025-10-30T16:04:00.943697",
+    "updatedAt": "2025-10-30T16:04:09.415869"
+  }
+]
